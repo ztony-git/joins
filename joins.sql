@@ -38,7 +38,7 @@ INNER JOIN shippers s
 	ON o.ShipVia = s.ShipperID;
     
 -- Q6: List the order id, order date, ship name, ship address of all orders that ordered "Sasquatch Ale"
-SELECT DISTINCT o.OrderID, o.OrderDate, o.ShipName, o.ShipAddress
+SELECT o.OrderID, o.OrderDate, o.ShipName, o.ShipAddress
 FROM orders o
 INNER JOIN `order details` od
 	ON o.OrderID = od.OrderID 
